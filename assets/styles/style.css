@@ -1,0 +1,70 @@
+body {
+    font-family: "Mulish", Arial, Helvetica, sans-serif;
+    background-color: #eff2f9;
+}
+.container {
+    max-width: 300px;
+    margin: 0  auto;
+    padding-top: 40px;
+}
+.task {
+    position: relative;
+    background: #fff;
+    padding: 7px 15px;
+    border-radius: 15px;
+    box-shadow: 0px 7px 0px 0px #d9d9db;
+    margin-bottom: 25px;
+}
+.task__title{
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.task__datetime{
+    background-color: #fff0d9;
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    word-spacing: 7px;
+    column-gap: 10px;
+    border-radius: 7px;
+    padding: 3px 5px;
+}
+.task__delete{
+    position: absolute;
+    top: 4px;
+    right: 4px;
+}
+.form_task-name{
+    font-weight: 500;
+    font-size: 18px;
+    border-radius: 5px;
+    border: 1px #000 solid;
+    padding: 7px;
+}
+.form_date{
+    padding: 5px;
+     margin: 5px 0;
+     font-weight: 300;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px #000 solid;
+}
+.form_create{
+    border: none;
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: rgb(32, 21, 238);
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: .3s;
+}
+.form_create:hover {
+    background-color: #24db58;
+    color: #eff2f9;
+}
+.error{
+    color: #9b0707;
+    display: none;
+}
